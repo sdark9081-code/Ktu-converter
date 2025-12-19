@@ -1,0 +1,5 @@
+Flask
+pandas
+PyPDF2
+xlsxwriter
+gunicorn
